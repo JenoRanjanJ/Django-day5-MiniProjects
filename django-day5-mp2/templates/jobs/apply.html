@@ -1,0 +1,6 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Applied Successfully</h2>
+<p>You have applied for {{ job.title }}.</p>
+<a href="{% url 'job_list' %}">Back to jobs</a>
+{% endblock %}
